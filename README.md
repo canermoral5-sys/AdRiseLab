@@ -4,7 +4,7 @@
 
 [![Website](https://img.shields.io/badge/Website-adriselab.com-blue)](https://adriselab.com)
 [![Meta Ads](https://img.shields.io/badge/Platform-Meta%20Ads-1877F2)](https://adriselab.com)
-[![Free Tier](https://img.shields.io/badge/Free-5%20Creatives-green)](https://adriselab.com)
+[![Pricing](https://img.shields.io/badge/Pricing-from%20%2439%2Fmo-orange)](https://adriselab.com/pricing)
 
 ---
 
@@ -74,16 +74,16 @@ That's it. What used to take days now takes 60 seconds.
 
 ## Get Started
 
-Start free with 5 creatives. No credit card required.
+Plans start at $39/month. Nothing goes live on Meta until you approve it.
 
-**[Try AdRiseLab](https://adriselab.com)**
+**[See plans](https://adriselab.com/pricing)**
 
 ---
 
 ## Links
 
 - [Website](https://adriselab.com)
-- [Pricing & Plans](https://adriselab.com/#pricing)
+- [Pricing & Plans](https://adriselab.com/pricing)
 - [How It Works](https://adriselab.com/#how-it-works)
 
 ---
