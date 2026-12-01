@@ -20,8 +20,6 @@ AdRiseLab turns any product URL into scroll-stopping Meta ad creatives using AI.
 
 ### Creative Generation
 - **URL-to-Ad** — Paste any product URL, AI extracts product data and generates creatives
-- **AI Image Generation** — Powered by Ideogram for high-converting ad visuals
-- **AI Ad Copy** — Claude AI writes 3 primary texts, 5 headlines, 5 descriptions per creative
 - **Multi-Format** — 1:1 Square, 4:5 Vertical, 9:16 Story, 1.91:1 Landscape
 - **20+ Languages** — Generate creatives in any language
 
